@@ -1,0 +1,17 @@
+{
+  "name": "zerodha-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zerodha (Kite) style stock trading dashboard — React + Node.js + Express + MongoDB",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix dashboard --include=dev",
+    "build": "npm run install:all && npm run build --prefix dashboard",
+    "start": "npm start --prefix backend",
+    "dev:api": "npm run dev --prefix backend",
+    "dev:web": "npm run dev --prefix dashboard"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
